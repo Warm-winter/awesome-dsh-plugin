@@ -1,0 +1,7 @@
+url: https://github.com/Warm-winter/dsh-modelscope
+name: Warm-winter/dsh-modelscope
+category: market
+tarball: https://github.com/Warm-winter/dsh-modelscope/releases/download/v0.1.0/dsh-modelscope-0.1.0.tgz
+description:
+  en: Adds MCP, Skills and Agents tabs to the DSH Plugins page for browsing ModelScope, syncing deployed cloud MCPs over Streamable HTTP and SSE, and installing skills and converted agent presets.
+  zh: 在 DSH 的插件页增加 MCP、Skills 和 Agents 三个页签，用于浏览 ModelScope、通过 Streamable HTTP 与 SSE 同步已部署的云 MCP，以及安装技能和转换后的 Agent 预设。
